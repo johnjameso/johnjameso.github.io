@@ -1,0 +1,26 @@
+---
+title: "John James Obermark"
+subtitle: "College Student"
+# `profile.jpg` photo by Jan Tinneberg on https://unsplash.com
+image: profile.jpg
+image-alt: "Photo of a door partially open revealing a green landscape"
+about: # https://quarto.org/docs/websites/website-about.html
+  template: solana
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com
+---
+
+A little bit about me and my life. 
+
+## Education
+
+Reed College, Portland \| Oregon \| Sept 2025 - June 2029
+
+## Experience
+
+Workplace \| Job title \| April 20XX - present
